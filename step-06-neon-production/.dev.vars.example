@@ -1,0 +1,5 @@
+# Step 06 Auth + Neon Postgres environment variables (copy to .dev.vars for local dev; never commit .dev.vars)
+BETTER_AUTH_SECRET=replace-with-random-32-byte-secret
+BETTER_AUTH_URL=http://localhost:8787
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require
+TEST_DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require
